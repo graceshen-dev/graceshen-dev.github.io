@@ -8,7 +8,8 @@ const facts = [
   "I was born in Calgary",
   "I can name 80 digits of pi (on a good day)",
   "I can recite the alphabet backwards",
-  "I can type at over 140WPM!"
+  "I can type at over 140WPM!",
+  "I love speech and debate"
 ];
 
 let current = 0; // which fact is showing 
